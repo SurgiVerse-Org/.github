@@ -158,4 +158,4 @@ When an AI assistant reviews retrieved surgical video clips to identify the curr
 | 🌐 Website | [surgiverse-web.vercel.app](https://surgiverse-web.vercel.app) |
 | 📄 Publications | [surgiverse-web.vercel.app/publications](https://surgiverse-web.vercel.app/publications) |
 | 💻 GitHub | [github.com/SurgiVerse-Org](https://github.com/SurgiVerse-Org) |
-| 🤗 HuggingFace | [huggingface.co/SurgiVerse](https://
+| 🤗 HuggingFace | [huggingface.co/SurgiVerse](https://huggingface.co/SurgiVerse) |
