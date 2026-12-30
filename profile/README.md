@@ -159,3 +159,40 @@ When an AI assistant reviews retrieved surgical video clips to identify the curr
 | 📄 Publications | [surgiverse-web.vercel.app/publications](https://surgiverse-web.vercel.app/publications) |
 | 💻 GitHub | [github.com/SurgiVerse-Org](https://github.com/SurgiVerse-Org) |
 | 🤗 HuggingFace | [huggingface.co/SurgiVerse](https://huggingface.co/SurgiVerse) |
+
+
+---
+
+## Strategic Positioning: Spatial LMS and Simulation Marketplace
+
+SurgiVerse is evolving from a standalone surgical simulator into a **spatial learning management system (LMS)** and **multi-sided simulation marketplace**. Rather than building every procedure internally, SurgiVerse will provide the authoring infrastructure, compatible developer SDKs, cross-platform DLC export pipelines, quality-review workflow and distribution platform.
+
+### Core Model
+
+- **Professor-driven requests**: Professors specify the surgeries and training objectives they need for their courses
+- **Developer marketplace**: Independent developers create simulations and variations using an open-source SurgiVerse/VRiMS SDK or compatible third-party tools (ORamaVR Creator, MAGES SDK), subject to licensing
+- **Cross-platform export**: Open-source tooling and documented export pipelines for Pico, Meta Quest, Windows/SteamVR and WebXR. Developers export and upload DLCs or target-specific simulation packages rather than the core team building every scenario
+- **Professor-led peer review**: Independent qualified professors review simulations for educational and clinical-content suitability before publication. Approved, versioned simulations enter a reusable global catalogue that other professors can adopt in their own courses. Peer review is distinct from formal clinical validation
+- **Students**: Practise procedures in VR digital twins and receive structured assessment
+
+### Business Model
+
+- Institutional course integration and B2B2C distribution
+- Developer compensation and marketplace revenue sharing
+- Commission-funded requests and specialist modules
+- Revisit unit economics, costs, forecast assumptions and pricing; do not invent financial figures
+
+### Data and AI/Robotics Opportunity (Longer-Term)
+
+- Capture consented simulation trials, learner performance, interaction trajectories and digital-twin state
+- Curate permitted data for robotics simulation, AI model training and evaluation
+- Obtain appropriate permissions, consent and de-identification
+- Never imply personal or patient data can automatically be reused
+
+### Important Distinctions
+
+- **Current verified functionality**: VR surgical simulation on Meta Quest, real CT anatomy, haptic feedback, AI scoring, SurgiVideoRAG video QA
+- **Planned capabilities**: Spatial LMS, simulation marketplace, professor peer review, cross-platform DLC export, developer SDK
+- **VRiMS implementation vs SurgiVerse plans**: VRiMS provides the underlying infrastructure; SurgiVerse plans to build the marketplace and LMS layer on top
+
+> **This is a planned expansion, not a claim that these features are already deployed in SurgiVerse.**
