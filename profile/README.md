@@ -1,4 +1,4 @@
-# SurgiVerse-Org
+# SurgiVerse
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/SurgiVerse-Org/.github/main/assets/cover.png" alt="SurgiVerse" width="100%">
