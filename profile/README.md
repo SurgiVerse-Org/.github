@@ -1,7 +1,7 @@
 # SurgiVerse-Org
 
 <div align="center">
-<img src="../assets/cover.png" alt="SurgiVerse" width="100%">
+<img src="assets/cover.png" alt="SurgiVerse" width="100%">
 </div>
 
 **SurgiVerse** is a research organization at Ain Shams University dedicated to advancing surgical simulation and video understanding through AI, VR, and immersive technologies.
