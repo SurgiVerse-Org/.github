@@ -4,6 +4,40 @@
 <img src="https://raw.githubusercontent.com/SurgiVerse-Org/.github/main/assets/cover.png" alt="SurgiVerse" width="100%">
 </div>
 
+## What SurgiVerse Is
+
+SurgiVerse is a **spatial learning management system (LMS)** and **multi-sided simulation marketplace** for surgical education. Rather than building every procedure internally, SurgiVerse provides the authoring infrastructure, compatible developer SDKs, cross-platform DLC export pipelines, quality-review workflow and distribution platform that connects three groups:
+
+### Professors
+Professors specify the surgeries and training objectives they need for their courses. They integrate independently reviewed simulations into their curricula, assign procedures to students, and evaluate student practice and performance through structured assessment dashboards.
+
+### Developers
+Independent developers create simulations and variations using an open-source SurgiVerse/VRiMS SDK or compatible third-party authoring tools (ORamaVR Creator, MAGES SDK), subject to licensing. Developers export and upload DLCs or target-specific simulation packages for Pico, Meta Quest, Windows/SteamVR and WebXR using documented export pipelines. The core team does not build every scenario — the community does.
+
+### Students
+Students practise procedures in VR digital twins reconstructed from real CT and endoscopic data, using wearable haptic gloves for realistic tissue interaction. Every session streams to a role-based web dashboard with AI-assisted assessment.
+
+### Quality and Review
+Independent qualified professors review simulations for educational and clinical-content suitability before publication. Approved, versioned simulations enter a reusable global catalogue that other professors can adopt in their own courses. Peer review ensures educational quality; it is distinct from formal clinical validation.
+
+### Platform and Tooling
+- Open-source SDK and documented platform-specific export pipelines
+- Published open-source tools on GitHub to support a developer community
+- Cross-platform support: Pico, Meta Quest, Windows/SteamVR, WebXR
+- Developers export and upload DLCs or target-specific simulation packages
+
+### Data and AI Opportunity
+Consented simulation trials, learner performance data, interaction trajectories and digital-twin state can be curated (with appropriate permissions, consent and de-identification) to support robotics simulation, AI model training and evaluation. Personal or patient data is never automatically reused.
+
+### Current Capabilities
+- VR surgical simulation on Meta Quest with real CT anatomy
+- Haptic feedback via Dexmo gloves
+- AI scoring and structured assessment dashboards
+- SurgiVideoRAG: retrieval-augmented surgical video question answering
+- Real-time performance metrics and personalized feedback
+
+---
+
 ## The Future Standard for Surgical Simulation
 
 SurgiVerse replaces cadaveric labs, democratizes training access, and feeds the next generation of autonomous surgical AI. We combine VR simulation, real CT anatomy, haptic feedback, AI scoring, and accessible pricing into a single platform for surgical education.
@@ -163,41 +197,6 @@ When an AI assistant reviews retrieved surgical video clips to identify the curr
 
 ---
 
-## What SurgiVerse Is
-
-SurgiVerse is a **spatial learning management system (LMS)** and **multi-sided simulation marketplace** for surgical education. Rather than building every procedure internally, SurgiVerse provides the authoring infrastructure, compatible developer SDKs, cross-platform DLC export pipelines, quality-review workflow and distribution platform that connects three groups:
-
-### Professors
-Professors specify the surgeries and training objectives they need for their courses. They integrate independently reviewed simulations into their curricula, assign procedures to students, and evaluate student practice and performance through structured assessment dashboards.
-
-### Developers
-Independent developers create simulations and variations using an open-source SurgiVerse/VRiMS SDK or compatible third-party authoring tools (ORamaVR Creator, MAGES SDK), subject to licensing. Developers export and upload DLCs or target-specific simulation packages for Pico, Meta Quest, Windows/SteamVR and WebXR using documented export pipelines. The core team does not build every scenario — the community does.
-
-### Students
-Students practise procedures in VR digital twins reconstructed from real CT and endoscopic data, using wearable haptic gloves for realistic tissue interaction. Every session streams to a role-based web dashboard with AI-assisted assessment.
-
-### Quality and Review
-
-Independent qualified professors review simulations for educational and clinical-content suitability before publication. Approved, versioned simulations enter a reusable global catalogue that other professors can adopt in their own courses. Peer review ensures educational quality; it is distinct from formal clinical validation.
-
-### Platform and Tooling
-
-- Open-source SDK and documented platform-specific export pipelines
-- Published open-source tools on GitHub to support a developer community
-- Cross-platform support: Pico, Meta Quest, Windows/SteamVR, WebXR
-- Developers export and upload DLCs or target-specific simulation packages
-
-### Data and AI Opportunity
-
-Consented simulation trials, learner performance data, interaction trajectories and digital-twin state can be curated (with appropriate permissions, consent and de-identification) to support robotics simulation, AI model training and evaluation. Personal or patient data is never automatically reused.
-
-### Current Capabilities
-
-- VR surgical simulation on Meta Quest with real CT anatomy
-- Haptic feedback via Dexmo gloves
-- AI scoring and structured assessment dashboards
-- SurgiVideoRAG: retrieval-augmented surgical video question answering
-- Real-time performance metrics and personalized feedback
 
 ---
 
